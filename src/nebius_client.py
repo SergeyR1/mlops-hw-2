@@ -4,8 +4,6 @@ Nebius remains the default provider for the homework submission.
 When YANDEX_API_KEY and YANDEX_FOLDER_ID are set, use Yandex AI Studio
 as a local fallback while keeping the rest of the app unchanged.
 """
-import json
-import re
 
 from __future__ import annotations
 
@@ -17,6 +15,8 @@ from openai import OpenAI
 
 from src.config import get_settings
 
+import json
+import re
 
 @dataclass
 class _Message:

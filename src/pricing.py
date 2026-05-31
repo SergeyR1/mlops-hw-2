@@ -37,6 +37,12 @@ def _get_prices() -> dict[str, tuple[float, float]]:
     call `_get_prices.cache_clear()` to force a refresh.
     """
     settings = get_settings()
+
+    # No Nebius key (e.g. running on the Yandex fallback) → skip the pricing
+    # fetch entirely. Cost stays 0 without spamming an "Illegal header" error.
+    if settings.nebius_api_key is None:
+        return {}
+
     url = settings.nebius_base_url.rstrip("/") + "/models"
     headers = {"Authorization": f"Bearer {settings.nebius_api_key.get_secret_value()}"}
     try:
