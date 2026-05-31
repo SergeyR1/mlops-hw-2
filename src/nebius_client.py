@@ -4,6 +4,8 @@ Nebius remains the default provider for the homework submission.
 When YANDEX_API_KEY and YANDEX_FOLDER_ID are set, use Yandex AI Studio
 as a local fallback while keeping the rest of the app unchanged.
 """
+import json
+import re
 
 from __future__ import annotations
 
@@ -36,6 +38,24 @@ class _Usage:
 class _Completion:
     choices: list[_Choice]
     usage: _Usage | None = None
+
+
+def _coerce_json(text: str) -> str:
+    """Pull the first JSON object out of a possibly chatty Yandex reply."""
+    text = text.strip()
+    # strip ```json ... ``` fences if present
+    fenced = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
+    if fenced:
+        return fenced.group(1)
+    brace = re.search(r"\{.*\}", text, re.DOTALL)
+    if brace:
+        candidate = brace.group(0)
+        try:
+            json.loads(candidate)
+            return candidate
+        except json.JSONDecodeError:
+            pass
+    return text
 
 
 def _extract_response_text(response: Any) -> str:
@@ -88,12 +108,25 @@ class _YandexChatCompletions:
         instructions = "\n\n".join(system_parts).strip()
         user_input = "\n\n".join(user_parts).strip()
 
+        json_schema_hint = None
         if response_format is not None:
-            instructions = (
-                instructions
-                + "\n\nReturn only valid compact JSON. "
-                + "Do not include Markdown, comments, or extra text."
-            ).strip()
+            schema = (
+                response_format.get("json_schema", {})
+                .get("schema", {})
+            )
+            props = schema.get("properties", {})
+            enum_lines = []
+            for field, spec in props.items():
+                if "enum" in spec:
+                    allowed = ", ".join(spec["enum"])
+                    enum_lines.append(f'- "{field}" must be one of: {allowed}')
+            json_schema_hint = (
+                "\n\nReply with ONLY a single compact JSON object, no Markdown, "
+                "no comments, no extra text. The object must match this schema:\n"
+                + "\n".join(enum_lines)
+                + '\nExample: {"verdict": "answered_correctly"}'
+            )
+            instructions = (instructions + json_schema_hint).strip()
 
         yandex_model = self._resolve_model(model)
 
@@ -106,6 +139,8 @@ class _YandexChatCompletions:
         )
 
         text = _extract_response_text(response)
+        if response_format is not None:
+            text = _coerce_json(text)
         return _Completion(
             choices=[_Choice(message=_Message(content=text))],
             usage=_extract_usage(response),
