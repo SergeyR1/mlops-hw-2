@@ -28,8 +28,14 @@ class Settings(BaseSettings):
     )
 
     # Nebius Token Factory
-    nebius_api_key: SecretStr = Field(...)
+    nebius_api_key: SecretStr | None = None
     nebius_base_url: str = "https://api.tokenfactory.nebius.com/v1/"
+
+    # Yandex AI Studio fallback
+    yandex_api_key: SecretStr | None = None
+    yandex_folder_id: str | None = None
+    yandex_base_url: str = "https://ai.api.cloud.yandex.net/v1"
+    yandex_model: str = "yandexgpt-lite"
 
     # MLflow
     mlflow_tracking_uri: str = "http://localhost:5000"
