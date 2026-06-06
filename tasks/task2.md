@@ -1,7 +1,5 @@
 # Task 2 — Promotion CLI
 
-**Time:** 3–5 hours.
-
 **Files:** `scripts/promote.py` — fill in four subcommand function bodies. Argparse scaffolding is already wired.
 
 ## What promotion is
@@ -224,11 +222,7 @@ Walk through the UX session above, then inspect `cat promotion-log.jsonl`. Verif
 
 ## Submission
 
-Submit `submissions/task2/` with:
+Submit a `*.zip` file with:
 
 1. **`promote.py`** — your implementation.
 2. **`promotion-log.jsonl`** — the log from your demo session.
-3. **`session.md`** — real session transcript: `list` → `set` → `show` → another `set` (overwrite) → `rollback` → `show` → `rollback` (fails) → trigger the multiplicity warning by re-running `eval --config v5` then `set production v5` (should warn to stdout and continue with the latest v5) → `cat promotion-log.jsonl`. Capture stdout/stderr verbatim with one-line annotations between commands.
-4. **`writeup.md`** — 4–6 sentences:
-   - What's wrong with a local-file audit log in a real production deployment? Name one concrete failure mode.
-   - If you were extending this CLI to production use, name one feature you'd add (other than policy enforcement — deliberately a non-feature here) and why.
