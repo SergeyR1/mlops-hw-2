@@ -122,6 +122,7 @@ def _compute_metrics(rows: list[dict]) -> dict[str, float]:
         metrics[f"verdict_rate_{verdict}"] = count / n
         # TODO (Task 1): also log per-verdict absolute counts as
         # `judge_evaluations_total_{verdict}`. The `count` variable in scope
+        metrics[f"judge_evaluations_total_{verdict}"] = float(count)
         # is the integer count. Mirrors the Prometheus counter
         # `judge_evaluations_total` from Task 4 (one MLflow metric name per
         # verdict, since MLflow run-metrics don't carry labels). See tasks/task1.md.
@@ -137,6 +138,8 @@ def _compute_metrics(rows: list[dict]) -> dict[str, float]:
     # TODO (Task 1): add `request_latency_p50_seconds` and
     # `request_latency_p95_seconds`. Use `np.percentile(latencies, ...)` and
     # wrap with `float(...)` before storing. Mirrors the Prometheus histogram
+    metrics["request_latency_p50_seconds"] = float(np.percentile(latencies, 50))
+    metrics["request_latency_p95_seconds"] = float(np.percentile(latencies, 95))
     # quantiles for `chat_request_duration_seconds` from Task 4.
     # See tasks/task1.md.
 
@@ -147,6 +150,9 @@ def _compute_metrics(rows: list[dict]) -> dict[str, float]:
     # TODO (Task 1): add `total_output_tokens` and `mean_output_tokens`,
     # mirroring the input-token pattern. Each row has `total_output_tokens`.
     # See tasks/task1.md.
+    out_toks = [r["total_output_tokens"] for r in rows]
+    metrics["total_output_tokens"] = float(sum(out_toks))
+    metrics["mean_output_tokens"] = sum(out_toks) / n
 
     return metrics
 

@@ -27,6 +27,12 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
+    @property
+    def effective_nebius_base_url(self) -> str:
+        if self.yandex_api_key and self.yandex_folder_id:
+            return self.local_models_catalog_url
+        return self.nebius_base_url
+
     # Nebius Token Factory
     nebius_api_key: SecretStr | None = None
     nebius_base_url: str = "https://api.tokenfactory.nebius.com/v1/"
@@ -36,6 +42,7 @@ class Settings(BaseSettings):
     yandex_folder_id: str | None = None
     yandex_base_url: str = "https://ai.api.cloud.yandex.net/v1"
     yandex_model: str = "yandexgpt-lite"
+    yandex_judge_model: str = "yandexgpt-5.1"
 
     # MLflow
     mlflow_tracking_uri: str = "http://localhost:5000"
@@ -64,6 +71,9 @@ class Settings(BaseSettings):
     judge_temperature: float = 0.0
     judge_sample_rate: float = Field(0.05, ge=0.0, le=1.0)
     judge_queue_maxsize: int = 1000
+
+    #local prices catalog
+    local_models_catalog_url: str = "http://localhost:8000/v1"
 
 
 @lru_cache(maxsize=1)

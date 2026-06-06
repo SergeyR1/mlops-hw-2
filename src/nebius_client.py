@@ -83,10 +83,12 @@ def _extract_usage(response: Any) -> _Usage:
 
 
 class _YandexChatCompletions:
-    def __init__(self, client: OpenAI, folder_id: str, default_model: str):
+    def __init__(self, client, folder_id, default_model, judge_model, judge_source_name):
         self._client = client
         self._folder_id = folder_id
         self._default_model = default_model
+        self._judge_model = judge_model
+        self._judge_source_name = judge_source_name
 
     def create(
         self,
@@ -149,24 +151,31 @@ class _YandexChatCompletions:
     def _resolve_model(self, model: str) -> str:
         if model.startswith("gpt://"):
             return model
+        # The judge passes settings.judge_model; route it to the stronger model.
+        if model == self._judge_source_name:
+            return f"gpt://{self._folder_id}/{self._judge_model}"
         return f"gpt://{self._folder_id}/{self._default_model}"
 
 
 class _YandexChat:
-    def __init__(self, client: OpenAI, folder_id: str, default_model: str):
+    def __init__(self, client, folder_id, default_model, judge_model, judge_source_name):
         self.completions = _YandexChatCompletions(
             client=client,
             folder_id=folder_id,
             default_model=default_model,
+            judge_model=judge_model,
+            judge_source_name=judge_source_name,
         )
 
 
 class _YandexClient:
-    def __init__(self, client: OpenAI, folder_id: str, default_model: str):
+    def __init__(self, client, folder_id, default_model, judge_model, judge_source_name):
         self.chat = _YandexChat(
             client=client,
             folder_id=folder_id,
             default_model=default_model,
+            judge_model=judge_model,
+            judge_source_name=judge_source_name,
         )
 
 
@@ -184,6 +193,8 @@ def get_client() -> OpenAI | _YandexClient:
             client=yandex_client,
             folder_id=settings.yandex_folder_id,
             default_model=settings.yandex_model,
+            judge_model=settings.yandex_judge_model,
+            judge_source_name=settings.judge_model,
         )
 
     if settings.nebius_api_key is None:

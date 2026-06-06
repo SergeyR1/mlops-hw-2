@@ -37,15 +37,15 @@ def _get_prices() -> dict[str, tuple[float, float]]:
     call `_get_prices.cache_clear()` to force a refresh.
     """
     settings = get_settings()
+    url = settings.effective_nebius_base_url.rstrip("/") + "/models"
 
-    # No Nebius key (e.g. running on the Yandex fallback) → skip the pricing
-    # fetch entirely. Cost stays 0 without spamming an "Illegal header" error.
-    if settings.nebius_api_key is None:
-        return {}
-
-    url = settings.nebius_base_url.rstrip("/") + "/models"
-    headers = {"Authorization": f"Bearer {settings.nebius_api_key.get_secret_value()}"}
+    # стало:
+    headers = {}
+    _nebius_key = settings.nebius_api_key.get_secret_value() if settings.nebius_api_key else ""
+    if _nebius_key:
+        headers["Authorization"] = f"Bearer {_nebius_key}"
     try:
+        print(f"[pricing] fetching from: {url}, headers: {list(headers.keys())}")
         resp = httpx.get(
             url,
             params={"verbose": "true"},
@@ -71,6 +71,17 @@ def _get_prices() -> dict[str, tuple[float, float]]:
         except (TypeError, ValueError):
             continue
         out[m["id"]] = (prompt, completion)
+        # Nebius API uses "org/Model-Name" ids; the catalog from xlsx uses
+    # "Model-Name" without the org prefix. Build an alias lookup so both
+    # forms resolve to the same price entry.
+    MODEL_ID_ALIASES: dict[str, str] = {
+        "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B": "Nvidia-Nemotron-3-Nano-30B-A3B",
+        "meta-llama/Llama-3.3-70B-Instruct":     "Llama-3.3-70B-Instruct",
+    }
+    for alias, catalog_id in MODEL_ID_ALIASES.items():
+        if catalog_id in out and alias not in out:
+            out[alias] = out[catalog_id]
+
     return out
 
 

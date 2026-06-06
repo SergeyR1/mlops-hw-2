@@ -19,6 +19,9 @@ import asyncio
 import logging
 import random
 import time
+import json
+from pathlib import Path
+from fastapi.responses import JSONResponse
 from contextlib import asynccontextmanager
 from typing import AsyncIterator
 
@@ -59,6 +62,10 @@ _ASSISTANT_INFO_LABEL_ORDER = (
     "model_version",
 )
 
+
+_LOCAL_MODELS_CATALOG_PATH = (
+    Path(__file__).resolve().parents[2] / "data" / "nebius_catalog.json"
+)
 
 # --- Reload machinery -------------------------------------------------------
 
@@ -201,6 +208,21 @@ class ReloadResponse(BaseModel):
 async def health() -> dict[str, str]:
     return {"status": "ok"}
 
+
+@app.get("/v1/models")
+async def list_local_models_catalog():
+    if not _LOCAL_MODELS_CATALOG_PATH.exists():
+        return JSONResponse(
+            status_code=404,
+            content={
+                "error": "local_models_catalog_missing",
+                "path": str(_LOCAL_MODELS_CATALOG_PATH),
+            },
+        )
+
+    return JSONResponse(
+        content=json.loads(_LOCAL_MODELS_CATALOG_PATH.read_text(encoding="utf-8"))
+    )
 
 @app.post(
     "/admin/reload",
