@@ -77,6 +77,8 @@ def _get_prices() -> dict[str, tuple[float, float]]:
     MODEL_ID_ALIASES: dict[str, str] = {
         "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B": "Nvidia-Nemotron-3-Nano-30B-A3B",
         "meta-llama/Llama-3.3-70B-Instruct":     "Llama-3.3-70B-Instruct",
+        "deepseek-ai/DeepSeek-V3.2": "DeepSeek-V3.2",
+        "deepseek-ai/DeepSeek-V3.2-fast": "DeepSeek-V3.2-fast"
     }
     for alias, catalog_id in MODEL_ID_ALIASES.items():
         if catalog_id in out and alias not in out:

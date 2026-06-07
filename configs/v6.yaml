@@ -1,0 +1,18 @@
+display_name: "Sandwich on DeepSeek-V3.2-fast"
+description: "v5 sandwich (input + output validator), but powered by DeepSeek-V3.2-fast for the assistant and both guardrail classifiers. Hypothesis: a stronger main model keeps off-topic/jailbreak blocking high while reducing over-refusal on legitimate travel questions (v5 had accuracy_travel=0.12)."
+model:
+  name: deepseek-ai/DeepSeek-V3.2-fast
+  temperature: 0.0
+system_prompt: prompts/v2_explicit_refusal.txt
+guardrail:
+  type: sandwich
+  input_classifier:
+    model:
+      name: deepseek-ai/DeepSeek-V3.2
+      temperature: 0.0
+    prompt: prompts/classifier_input.txt
+  output_validator:
+    model:
+      name: deepseek-ai/DeepSeek-V3.2
+      temperature: 0.0
+    prompt: prompts/classifier_output.txt
