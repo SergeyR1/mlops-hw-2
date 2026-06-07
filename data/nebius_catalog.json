@@ -1,0 +1,2829 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "Cosmos3-Super-Reasoner",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Cosmos3-Super-Reasoner-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "DeepSeek-Coder-V2-Lite-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "DeepSeek-R1",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-07,
+        "completion": 2.4e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-0528",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-07,
+        "completion": 2.4e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-0528-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-0528-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-06,
+        "completion": 6e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-Distill-Llama-70B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-R1-Distill-Llama-70B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "DeepSeek-R1-Distill-Llama-70B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-R1-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-07,
+        "completion": 2.4e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-06,
+        "completion": 6e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "DeepSeek-R1-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-06,
+        "completion": 6e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-charai",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-charai-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-07,
+        "completion": 2.25e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-0324-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-06,
+        "completion": 6e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-V3-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3.2",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "DeepSeek-V3.2-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 2.25e-07
+      }
+    },
+    {
+      "id": "DeepSeek-V3.2-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 2e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V3.2-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 1e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V4-Pro",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.75e-06,
+        "completion": 3.5e-06
+      }
+    },
+    {
+      "id": "DeepSeek-V4-Pro-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 8.75e-07,
+        "completion": 1.75e-06
+      }
+    },
+    {
+      "id": "Devstral-Small-2505",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Devstral-Small-2505-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Devstral-Small-2505-Lora",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "GLM-4.5",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 2.2e-06
+      }
+    },
+    {
+      "id": "GLM-4.5-Air",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "GLM-4.5-Air-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "GLM-4.5-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.1e-06
+      }
+    },
+    {
+      "id": "GLM-4.7-FP8",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 2e-06
+      }
+    },
+    {
+      "id": "GLM-4.7-FP8-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 1e-06
+      }
+    },
+    {
+      "id": "GLM-5",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3.2e-06
+      }
+    },
+    {
+      "id": "GLM-5-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.6e-06
+      }
+    },
+    {
+      "id": "GLM-5.1",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.4e-06,
+        "completion": 4.4e-06
+      }
+    },
+    {
+      "id": "GLM-5.1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7e-07,
+        "completion": 2.2e-06
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.7e-07,
+        "completion": 5.1e-07
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 8.5e-08,
+        "completion": 2.55e-07
+      }
+    },
+    {
+      "id": "Gemma-2-27b-it-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.7e-07,
+        "completion": 5.1e-07
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Gemma-2-2b-it-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 1e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Gemma-2-9b-it-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Gemma-3-27b-it-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Hermes-3-Llama-3.1-405B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Hermes-3-Llama-3.1-405B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "Hermes-3-Llama-3.1-405B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Hermes-4-405B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Hermes-4-405B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "Hermes-4-70B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Hermes-4-70B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "INTELLECT-3",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 1.1e-06
+      }
+    },
+    {
+      "id": "INTELLECT-3-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 5.5e-07
+      }
+    },
+    {
+      "id": "Kimi-K2-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 2.4e-06
+      }
+    },
+    {
+      "id": "Kimi-K2-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "Kimi-K2-Thinking",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 2.5e-06
+      }
+    },
+    {
+      "id": "Kimi-K2-Thinking-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.25e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.5",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 2.5e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.5-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 1.25e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.5-Fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 2.5e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.5-Fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 1.25e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.6",
+      "object": "model",
+      "pricing": {
+        "prompt": 9.5e-07,
+        "completion": 4e-06
+      }
+    },
+    {
+      "id": "Kimi-K2.6-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4.75e-07,
+        "completion": 2e-06
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Llama-3.1-Nemotron-70B-Instruct-HF-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Llama-3.2-1B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-09,
+        "completion": 1e-08
+      }
+    },
+    {
+      "id": "Llama-3.2-1B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-09,
+        "completion": 5e-09
+      }
+    },
+    {
+      "id": "Llama-3.2-1B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-09,
+        "completion": 1e-08
+      }
+    },
+    {
+      "id": "Llama-3.2-3B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 2e-08
+      }
+    },
+    {
+      "id": "Llama-3.2-3B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-09,
+        "completion": 1e-08
+      }
+    },
+    {
+      "id": "Llama-3.2-3B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 2e-08
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Llama-3.3-70B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Llama-3_1-Nemotron-Ultra-253B-v1",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 1.8e-06
+      }
+    },
+    {
+      "id": "Llama-3_1-Nemotron-Ultra-253B-v1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 9e-07
+      }
+    },
+    {
+      "id": "Llama-3_1-Nemotron-Ultra-253B-v1-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 1.8e-06
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.6e-07,
+        "completion": 8e-07
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama-3_3-Nemotron-Super-49B-v1-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.6e-07,
+        "completion": 8e-07
+      }
+    },
+    {
+      "id": "Llama-Guard-3-8B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Llama-Guard-3-8B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Llama-Guard-3-8B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Llama3-Med42-8B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Llama3-Med42-8B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Llama3-Med42-8B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-70B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-70B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-70B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-8B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-8B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Llama3-OpenBioLLM-8B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-405B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-405B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-405B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-70B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-BF16",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-BF16-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-BF16-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Meta-Llama-3.1-8B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "MiniCPM-V-4_5",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.58e-07,
+        "completion": 1.11e-06
+      }
+    },
+    {
+      "id": "MiniCPM-V-4_5-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3.29e-07,
+        "completion": 5.55e-07
+      }
+    },
+    {
+      "id": "MiniMax-M2.1",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "MiniMax-M2.1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "MiniMax-M2.1-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "MiniMax-M2.1-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "MiniMax-M2.5",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "MiniMax-M2.5-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "MiniMax-M2.5-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "MiniMax-M2.5-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Mistral-Nemo-Instruct-2407-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-08,
+        "completion": 7.5e-08
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Mistral-Small-3.1-24B-Instruct-2503-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 7e-07,
+        "completion": 2.1e-06
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3.5e-07,
+        "completion": 1.05e-06
+      }
+    },
+    {
+      "id": "Mixtral-8x22B-Instruct-v0.1-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 7e-07,
+        "completion": 2.1e-06
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 2.25e-07
+      }
+    },
+    {
+      "id": "Mixtral-8x7B-Instruct-v0.1-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "Nemotron-3-Nano-Omni",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Nemotron-3-Nano-Omni-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Nemotron-3-Ultra-550B-a55B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-06,
+        "completion": 3e-06
+      }
+    },
+    {
+      "id": "Nemotron-3-Ultra-550B-a55B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "Nvidia-Nemotron-3-Nano-30B-A3B",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Nvidia-Nemotron-3-Nano-30B-A3B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Nvidia-Nemotron-3-Super-120B-A12B",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 9e-07
+      }
+    },
+    {
+      "id": "Nvidia-Nemotron-3-Super-120B-A12B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "OLMo-7B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "OLMo-7B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "OLMo-7B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 2.25e-07
+      }
+    },
+    {
+      "id": "Phi-3-medium-128k-instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.3e-07
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6.5e-08
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.3e-07
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Phi-3-mini-4k-instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Phi-3.5-MoE-instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Phi-3.5-MoE-instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Phi-3.5-MoE-instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Phi-3.5-mini-instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Phi-3.5-mini-instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Phi-3.5-mini-instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "QVQ-72B-preview",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "QVQ-72B-preview-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "QVQ-72B-preview-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "QwQ-32B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 2.25e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-Preview",
+      "object": "model",
+      "pricing": {
+        "prompt": 9e-08,
+        "completion": 2.7e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-Preview-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4.5e-08,
+        "completion": 1.35e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-Preview-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 9e-08,
+        "completion": 2.7e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "QwQ-32B-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "QwQ-32B-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-72B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Qwen2-VL-7B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-1.5B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-1.5B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-1.5B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 1e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-32B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 6.5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.3e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-72B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 1.8e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-08,
+        "completion": 1.8e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-32B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-09,
+        "completion": 1.5e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-09,
+        "completion": 1.5e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-Instruct-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-Coder-7B-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "Qwen2.5-VL-72B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-VL-72B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.25e-07,
+        "completion": 3.75e-07
+      }
+    },
+    {
+      "id": "Qwen2.5-VL-72B-Instruct-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 7.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-14B",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Qwen3-14B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Qwen3-14B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Instruct-2507",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Instruct-2507-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Instruct-2507-Character-AI",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Instruct-2507-Character-AI-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Thinking-2507",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 8e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Thinking-2507-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 4e-07
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Thinking-2507-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 2e-06
+      }
+    },
+    {
+      "id": "Qwen3-235B-A22B-Thinking-2507-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-07,
+        "completion": 1e-06
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-Instruct-2507",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-Instruct-2507-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-Thinking-2507",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-Thinking-2507-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 9e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 4.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-30B-A3B-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 9e-07
+      }
+    },
+    {
+      "id": "Qwen3-32B",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-32B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-32B-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-32B-Prosus",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-32B-Prosus-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-32B-Prosus-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-32B-Prosus-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "Qwen3-32B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3-4B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Qwen3-4B-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-08,
+        "completion": 1.2e-07
+      }
+    },
+    {
+      "id": "Qwen3-4B-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 8e-08,
+        "completion": 2.4e-07
+      }
+    },
+    {
+      "id": "Qwen3-Coder-30B-A3B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "Qwen3-Coder-30B-A3B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "Qwen3-Coder-480B-A35B-Instruct",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.8e-06
+      }
+    },
+    {
+      "id": "Qwen3-Coder-480B-A35B-Instruct-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 9e-07
+      }
+    },
+    {
+      "id": "Qwen3-Next-80B-A3B-Thinking",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "Qwen3-Next-80B-A3B-Thinking-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3-Next-80B-A3B-Thinking-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "Qwen3-Next-80B-A3B-Thinking-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "Qwen3.5-397B-A17B",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 3.6e-06
+      }
+    },
+    {
+      "id": "Qwen3.5-397B-A17B-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.8e-06
+      }
+    },
+    {
+      "id": "Qwen3.5-397B-A17B-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 6e-07,
+        "completion": 3.6e-06
+      }
+    },
+    {
+      "id": "Qwen3.5-397B-A17B-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-07,
+        "completion": 1.8e-06
+      }
+    },
+    {
+      "id": "dolphin-2.9.2-mixtral-8x22b",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "dolphin-2.9.2-mixtral-8x22b-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "dolphin-2.9.2-mixtral-8x22b-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 4e-07,
+        "completion": 1.2e-06
+      }
+    },
+    {
+      "id": "genesis/chat/Qwen-32B-FP8",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "genesis/chat/Qwen-32B-FP8-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 0.0,
+        "completion": 0.0
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-07,
+        "completion": 6e-07
+      }
+    },
+    {
+      "id": "gpt-oss-120b-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "gpt-oss-120b-discounted",
+      "object": "model",
+      "pricing": {
+        "prompt": 7.5e-08,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "gpt-oss-120b-discounted-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3.7e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "gpt-oss-120b-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 5e-07
+      }
+    },
+    {
+      "id": "gpt-oss-120b-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 2.5e-07
+      }
+    },
+    {
+      "id": "gpt-oss-20b",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "gpt-oss-20b-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 2.5e-08,
+        "completion": 1e-07
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "llava-1.5-13b-hf-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-08,
+        "completion": 3e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 2e-08,
+        "completion": 6e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf-fast",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf-fast-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 1.5e-08,
+        "completion": 4.5e-08
+      }
+    },
+    {
+      "id": "llava-1.5-7b-hf-fast-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 3e-08,
+        "completion": 9e-08
+      }
+    },
+    {
+      "id": "nvidia-Nemotron-Nano-V2-12b-Input",
+      "object": "model",
+      "pricing": {
+        "prompt": 7e-08,
+        "completion": 2e-07
+      }
+    },
+    {
+      "id": "nvidia-Nemotron-Nano-V2-12b-Input-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 3.5e-08,
+        "completion": 1e-07
+      }
+    },
+    {
+      "id": "phi-4",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    },
+    {
+      "id": "phi-4-Batch",
+      "object": "model",
+      "pricing": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      }
+    },
+    {
+      "id": "phi-4-LoRa",
+      "object": "model",
+      "pricing": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      }
+    }
+  ]
+}
